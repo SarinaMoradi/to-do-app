@@ -1,0 +1,288 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Merriweather", serif;
+  height: 100vh;
+  width: 100%;
+  background-image: url("pics/background-wall-concept-with-copy-space.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top:2rem ;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+  width: 100%;
+}
+
+h1 {
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+}
+
+h3 {
+  color: black;
+}
+
+.todo-app {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  backdrop-filter: blur(8px);
+  padding: 8rem 4rem;
+  border: 1px solid rgba(3, 3, 3, 0.301);
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  gap: 30px;
+}
+
+.stat-container {
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+  color: #fff;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.details h3 {
+  margin: 0;
+}
+
+#progressBar {
+  width: 100%;
+  height: 7px;
+  background-color: gray;
+  border-radius: 20px;
+  position: relative;
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+#progress {
+  width: 0%;
+  height: 100%;
+  background-color: #4b164c;
+  border-radius: 20px;
+  transition: width 0.2s ease;
+}
+
+#numbers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  background-color: #dd88cf;
+  border: 1px solid rgba(128, 128, 128, 0.356);
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  margin-left: 1rem;
+}
+
+.stats-number {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.input-area input {
+  padding: 8px 15px;
+  outline: none;
+  border: solid rgba(26, 25, 25, 0.315) 0.5px;
+  border-radius: 20px;
+  background-color: #f8e7f6;
+  color: rgb(0, 0, 0);
+}
+
+.input-area input::placeholder {
+  color: rgb(12, 14, 15);
+}
+
+.input-area button {
+  padding: 8px;
+  border: solid rgba(26, 25, 25, 0.315) 0.5px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #f8e7f6;
+}
+
+.input-area button:hover {
+  transform: scale(1.1);
+  background-color: #4b164c;
+}
+
+.todo-container {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+}
+
+.todo-container ul {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 8px;
+
+  color: antiquewhite;
+}
+
+#task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-decoration: none;
+  padding: 5px 10px;
+  background-color: #f8e7f6;
+  border-radius: 20px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #000000;
+  position: relative;
+  transition: box-shadow 0.2s ease;
+  width: 100%;
+}
+
+#task-list li .checkbox {
+  min-width: 20px;
+  height: 20px;
+  border: 2px solid rgba(0, 0, 0, 0.445);
+  appearance: none;
+  background: transparent;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#task-list li .checkbox:checked {
+  background-color: #4b164c;
+  transition: scale(1.1);
+}
+
+#task-list li .checkbox:checked::before {
+  content: "\2713";
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+}
+
+#task-list li span {
+  flex: 1;
+  margin-left: 10px;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.task-btns {
+  display: flex;
+  gap: 10px;
+  margin-left: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-btns button {
+  background-color: #dd88cf;
+  color: #fff;
+  border: none;
+  padding: 3px;
+  border-radius: 50%;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  transition: all 0.2s ease;
+  width: 25px;
+  height: 25px;
+}
+
+.task-btns button:hover {
+  transform: scale(1.2);
+}
+
+.task-btns .edit-btn {
+  background: #dd88cf;
+}
+
+.task-btns .delete-btn {
+  background: rgb(0, 0, 0);
+}
+
+#task-list li.completed span {
+  text-decoration: 2px line-through #4b164c;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 0 20px;
+    padding: 0 10px;
+  }
+
+  .todo-app {
+    padding: 1.5rem;
+    gap: 20px;
+  }
+
+  #numbers {
+    width: 60px;
+    height: 60px;
+    font-size: 1rem;
+  }
+
+  .input-area input {
+    font-size: 1rem;
+  }
+
+  #task-list li {
+    font-size: 1rem;
+  }
+}
